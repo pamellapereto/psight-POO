@@ -1,0 +1,14 @@
+C:\Users\pamella.cpesilva\Documents\psight\psight\bin\Debug\net8.0\psight.exe
+C:\Users\pamella.cpesilva\Documents\psight\psight\bin\Debug\net8.0\psight.deps.json
+C:\Users\pamella.cpesilva\Documents\psight\psight\bin\Debug\net8.0\psight.runtimeconfig.json
+C:\Users\pamella.cpesilva\Documents\psight\psight\bin\Debug\net8.0\psight.dll
+C:\Users\pamella.cpesilva\Documents\psight\psight\bin\Debug\net8.0\psight.pdb
+C:\Users\pamella.cpesilva\Documents\psight\psight\obj\Debug\net8.0\psight.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pamella.cpesilva\Documents\psight\psight\obj\Debug\net8.0\psight.AssemblyInfoInputs.cache
+C:\Users\pamella.cpesilva\Documents\psight\psight\obj\Debug\net8.0\psight.AssemblyInfo.cs
+C:\Users\pamella.cpesilva\Documents\psight\psight\obj\Debug\net8.0\psight.csproj.CoreCompileInputs.cache
+C:\Users\pamella.cpesilva\Documents\psight\psight\obj\Debug\net8.0\psight.dll
+C:\Users\pamella.cpesilva\Documents\psight\psight\obj\Debug\net8.0\refint\psight.dll
+C:\Users\pamella.cpesilva\Documents\psight\psight\obj\Debug\net8.0\psight.pdb
+C:\Users\pamella.cpesilva\Documents\psight\psight\obj\Debug\net8.0\psight.genruntimeconfig.cache
+C:\Users\pamella.cpesilva\Documents\psight\psight\obj\Debug\net8.0\ref\psight.dll

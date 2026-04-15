@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pamella.cpesilva\\Documents\\psight\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9702FF59-B71D-45F2-81A3-134DEFE38999}|psight\\psight.csproj|c:\\users\\pamella.cpesilva\\documents\\psight\\psight\\model\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9702FF59-B71D-45F2-81A3-134DEFE38999}|psight\\psight.csproj|solutionrelative:psight\\model\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9702FF59-B71D-45F2-81A3-134DEFE38999}|psight\\psight.csproj|c:\\users\\pamella.cpesilva\\documents\\psight\\psight\\model\\secretaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9702FF59-B71D-45F2-81A3-134DEFE38999}|psight\\psight.csproj|solutionrelative:psight\\model\\secretaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9702FF59-B71D-45F2-81A3-134DEFE38999}|psight\\psight.csproj|c:\\users\\pamella.cpesilva\\documents\\psight\\psight\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9702FF59-B71D-45F2-81A3-134DEFE38999}|psight\\psight.csproj|solutionrelative:psight\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9702FF59-B71D-45F2-81A3-134DEFE38999}|psight\\psight.csproj|c:\\users\\pamella.cpesilva\\documents\\psight\\psight\\model\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9702FF59-B71D-45F2-81A3-134DEFE38999}|psight\\psight.csproj|solutionrelative:psight\\model\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9702FF59-B71D-45F2-81A3-134DEFE38999}|psight\\psight.csproj|c:\\users\\pamella.cpesilva\\documents\\psight\\psight\\model\\profissional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9702FF59-B71D-45F2-81A3-134DEFE38999}|psight\\psight.csproj|solutionrelative:psight\\model\\profissional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 39,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pamella.cpesilva\\Documents\\psight\\psight\\Program.cs",
+              "RelativeDocumentMoniker": "psight\\Program.cs",
+              "ToolTip": "C:\\Users\\pamella.cpesilva\\Documents\\psight\\psight\\Program.cs",
+              "RelativeToolTip": "psight\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAB8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:00:31.223Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Profissional.cs",
+              "DocumentMoniker": "C:\\Users\\pamella.cpesilva\\Documents\\psight\\psight\\model\\Profissional.cs",
+              "RelativeDocumentMoniker": "psight\\model\\Profissional.cs",
+              "ToolTip": "C:\\Users\\pamella.cpesilva\\Documents\\psight\\psight\\model\\Profissional.cs",
+              "RelativeToolTip": "psight\\model\\Profissional.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:13:18.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\pamella.cpesilva\\Documents\\psight\\psight\\model\\Usuario.cs",
+              "RelativeDocumentMoniker": "psight\\model\\Usuario.cs",
+              "ToolTip": "C:\\Users\\pamella.cpesilva\\Documents\\psight\\psight\\model\\Usuario.cs",
+              "RelativeToolTip": "psight\\model\\Usuario.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAA9wBoAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T19:05:47.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Secretaria.cs",
+              "DocumentMoniker": "C:\\Users\\pamella.cpesilva\\Documents\\psight\\psight\\model\\Secretaria.cs",
+              "RelativeDocumentMoniker": "psight\\model\\Secretaria.cs",
+              "ToolTip": "C:\\Users\\pamella.cpesilva\\Documents\\psight\\psight\\model\\Secretaria.cs",
+              "RelativeToolTip": "psight\\model\\Secretaria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:13:16.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Paciente.cs",
+              "DocumentMoniker": "C:\\Users\\pamella.cpesilva\\Documents\\psight\\psight\\model\\Paciente.cs",
+              "RelativeDocumentMoniker": "psight\\model\\Paciente.cs",
+              "ToolTip": "C:\\Users\\pamella.cpesilva\\Documents\\psight\\psight\\model\\Paciente.cs",
+              "RelativeToolTip": "psight\\model\\Paciente.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAFoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:13:12.609Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
